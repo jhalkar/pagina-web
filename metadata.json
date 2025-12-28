@@ -1,0 +1,8 @@
+{
+  "name": "Alfha Centauri - Growth Agency 2",
+  "description": "A high-end landing page for a specialized growth agency focusing on Brand Authority, Traffic Acquisition, and Data Intelligence.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
